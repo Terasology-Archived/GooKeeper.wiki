@@ -10,3 +10,6 @@ Following is a list of currently developed equipment and other utility blocks:
 - Visitor Exit Block
 - Pen Visit Block
 - Player Wallet Block
+
+## Testing
+Refer to [this wiki page](https://github.com/Terasology/GooKeeper/wiki/Test-Plan) for a detailed overview on the test plan.
