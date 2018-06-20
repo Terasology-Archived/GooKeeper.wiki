@@ -9,8 +9,8 @@ With the new module fetched, you need to regenerate the IntelliJ project file by
 - Under `Advanced` game settings, select the `GooKeeper` module from the list and activate it. This will activate the required dependencies as well.
 
 ## Playthrough
-A video demonstrating all the gameplay mechanics currently developed:
-Click [here](https://www.youtube.com/watch?v=auDelZQlAnU) to view the video
+Here's a short video demonstrating all the gameplay mechanics currently developed or being developed:
+[here](https://www.youtube.com/watch?v=auDelZQlAnU)
 
 ## Player Inventory
 So initially the player starts with all the basic requirements, such as the PlazMaster cannon, Slime-pod launcher, pen blocks, visit blocks, visitor entrance block, wallet block and a `StructureTemplates` toolbox. <br>
