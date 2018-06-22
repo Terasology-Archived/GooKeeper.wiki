@@ -19,3 +19,8 @@ In order to spawn the GooZoo structure,
 2. Under this option, select the "GooKeeper:GooZoo" option. This will give you a `StructureTemplate` item in your inventory. 
 3. Select this item and activate it while pointing at any of the ground blocks. 
 <p> This will instantiate your brand new GooZoo and now you are ready to go Gooey hunting!
+
+## Gooey Capturing
+You are provided with the revolutionary <b>PlazMaster 3000</b> cannon which can be used to stun gooeys! In order to use the gun, just aim towards any gooey and press <b>Right Mouse-Click or E</b>. <br>
+Beware! They will get hurt and may come chasing you but you must keep firing your shots and ultimately stun them. When a gooey gets stunned, this is the time to select your <b>Slime Pod Launcher</b> and activate it by pressing <b>Right Mouse-Click</b> to throw out a slime pod to capture it and if you are lucky, you might successfully capture it! <br>
+With the gooey captured, pick up the thrown slime pod and bring it back to your zoo. In order to release the captured gooey, make sure to select the slime pod item and then while aiming at any of the pen blocks corresponding to the captured gooey type, press <b>Right Mouse-Click or E</b>. This will release the captured gooey, and congratulations you have successfully completed your first gooey hunt! <br>
