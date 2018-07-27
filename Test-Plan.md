@@ -29,3 +29,7 @@ You are provided with the revolutionary <b>PlazMaster 3000</b> cannon which can 
 Beware! They will get hurt and may come chasing you but you must keep firing your shots and ultimately stun them. <br> <br>
 When a gooey gets stunned, this is the time to select your <b>Slime Pod Launcher</b> and activate it by pressing <b>Right Mouse-Click</b> to throw out a slime pod to capture it and if you are lucky, you might successfully capture it! <br> <br>
 With the gooey captured, pick up the thrown slime pod and bring it back to your zoo. In order to release the captured gooey, make sure to select the slime pod item and then while aiming at the ground blocks within any pen corresponding to the captured gooey type**, press <b>Right Mouse-Click</b>. This will release the captured gooey, and congratulations you have successfully completed your first gooey hunt! <br> 
+
+## Gooey Feeding
+Once you have captured a gooey, its going to be nurtured and nourished - just like a baby! You can point towards one of your captured gooeys, which would reveal a tooltip displaying the gooeys current health status, as well as the items that can be fed to it. <br> <br>
+Grab any of the food item blocks and keep it held. In order to feed the gooey, you need to "activate" it by pointing towards it and pressing <b>E</b>. This would bring up a screen wherein you can choose whether to feed the gooey, or make it follow you, and of course you choose the former here. This way, you need to take care of all your captured gooeys, or else ...
