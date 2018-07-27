@@ -6,20 +6,23 @@ With the new module fetched, you need to regenerate the IntelliJ project file by
 
 ## New game setup
 - Launch the game and create a new game under "Single Player" mode.
+- In the `Gameplay Template` option, select `GooKeeper`.
 - Under `Advanced` game settings, select the `GooKeeper` module from the list and activate it. This will activate the required dependencies as well.
 
 ## Playthrough
-Here's a short video demonstrating all the gameplay mechanics currently developed or being developed:
-[here](https://www.youtube.com/watch?v=auDelZQlAnU)
+Here's a short video demonstrating gooey capturing, visitor system and other equipment.
+[Video link](https://www.youtube.com/watch?v=auDelZQlAnU)
 
 ## Player Inventory
-So initially the player starts with all the basic requirements, such as the PlazMaster cannon, Slime-pod launcher, pen blocks, visit blocks, visitor entrance block, wallet block and a `StructureTemplates` toolbox. <br>
+So initially the player starts with all the basic requirements, such as the PlazMaster cannon, Slime-pod launcher, pen blocks, visit blocks, visitor entrance block details of which can be found displayed on the HUD. <br>
+<!--
 In order to spawn the GooZoo structure, 
 1. Activate the "toolbox" item and select "StructureTemplates" from the list of options.
 2. Under this option, select the "GooKeeper:GooZoo" option. This will give you a `StructureTemplate` item in your inventory. 
 3. Select this item and activate it while pointing at any of the ground blocks. 
 <p> This will instantiate your brand new GooZoo and now you are ready to go Gooey hunting!
-
+-->
+In order to build your own GooZoo, you are provided with gooey pen blocks of 3 types - namely Red, Blue and Yellow. You can create pens for the gooeys that you would be capturing using these blocks. A typical pen looks like the following, although you are free to design pens of your liking, but make sure that they are "closed" so that the captured gooeys dont sneak their way out!
 ## Gooey Capturing
 You are provided with the revolutionary <b>PlazMaster 3000</b> cannon which can be used to stun gooeys! In order to use the gun, just aim towards any gooey and press <b>Right Mouse-Click or E</b>. <br>
 Beware! They will get hurt and may come chasing you but you must keep firing your shots and ultimately stun them. <br> <br>
