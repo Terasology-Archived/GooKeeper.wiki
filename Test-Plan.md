@@ -22,9 +22,10 @@ In order to spawn the GooZoo structure,
 3. Select this item and activate it while pointing at any of the ground blocks. 
 <p> This will instantiate your brand new GooZoo and now you are ready to go Gooey hunting!
 -->
-In order to build your own GooZoo, you are provided with gooey pen blocks of 3 types - namely Red, Blue and Yellow. You can create pens for the gooeys that you would be capturing using these blocks. A typical pen looks like the following, although you are free to design pens of your liking, but make sure that they are "closed" so that the captured gooeys dont sneak their way out!
+In order to build your own GooZoo, you are provided with gooey pen blocks of 3 types - namely Red, Blue and Yellow. You can create pens for the gooeys that you would be capturing using these blocks. A typical pen looks like the following, although you are free to design pens of your liking, but make sure that they are "closed" so that the captured gooeys dont sneak their way out! <br>
+
 ## Gooey Capturing
 You are provided with the revolutionary <b>PlazMaster 3000</b> cannon which can be used to stun gooeys! In order to use the gun, just aim towards any gooey and press <b>Right Mouse-Click or E</b>. <br>
 Beware! They will get hurt and may come chasing you but you must keep firing your shots and ultimately stun them. <br> <br>
 When a gooey gets stunned, this is the time to select your <b>Slime Pod Launcher</b> and activate it by pressing <b>Right Mouse-Click</b> to throw out a slime pod to capture it and if you are lucky, you might successfully capture it! <br> <br>
-With the gooey captured, pick up the thrown slime pod and bring it back to your zoo. In order to release the captured gooey, make sure to select the slime pod item and then while aiming at any of the pen blocks corresponding to the captured gooey type, press <b>Right Mouse-Click or E</b>. This will release the captured gooey, and congratulations you have successfully completed your first gooey hunt! <br> 
+With the gooey captured, pick up the thrown slime pod and bring it back to your zoo. In order to release the captured gooey, make sure to select the slime pod item and then while aiming at any of the pen blocks corresponding to the captured gooey type**, press <b>Right Mouse-Click or E</b>. This will release the captured gooey, and congratulations you have successfully completed your first gooey hunt! <br> 
