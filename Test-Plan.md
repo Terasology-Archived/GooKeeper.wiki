@@ -33,3 +33,6 @@ With the gooey captured, pick up the thrown slime pod and bring it back to your 
 ## Gooey Feeding
 Once you have captured a gooey, its going to be nurtured and nourished - just like a baby! You can point towards one of your captured gooeys, which would reveal a tooltip displaying the gooeys current health status, as well as the items that can be fed to it. <br> <br>
 Grab any of the food item blocks and keep it held. In order to feed the gooey, you need to <b>"activate"</b> it by pointing towards it and pressing <b>E</b>. This would bring up a screen wherein you can choose whether to feed the gooey, or make it follow you, and of course you choose the former here. This way, you need to take care of all your captured gooeys, or else ...
+
+## Gooey Follow
+One interesting mechanic is that you can take your gooeys for a walk! All you need is one food item that they absolutely love and then just lure them with it. In order to do this, you need to activate the gooey entity whilst keeping the food item block held. This will make a screen pop up wherein you can select to "Lure" the gooey, and then it will start following you! You can enjoy this mechanic in several ways - to take a casual stroll around the GooWorld, or take it to the breeding station and generate new gooey varieties!
