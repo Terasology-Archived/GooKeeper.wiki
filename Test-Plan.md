@@ -22,7 +22,10 @@ In order to spawn the GooZoo structure,
 3. Select this item and activate it while pointing at any of the ground blocks. 
 <p> This will instantiate your brand new GooZoo and now you are ready to go Gooey hunting!
 -->
-In order to build your own GooZoo, you are provided with gooey pen blocks of 3 types - namely Red, Blue and Yellow. You can create pens for the gooeys that you would be capturing using these blocks. A typical pen looks like the following [TODO: add image here], although you are free to design pens of your liking, but make sure that they are "closed" so that the captured gooeys dont sneak their way out! <br>
+In order to build your own GooZoo, you are provided with gooey pen blocks of 3 types - namely Red, Blue and Yellow. You can create pens for the gooeys that you would be capturing using these blocks. A typical pen looks like the following , although you are free to design pens of your liking, but make sure that they are "closed" so that the captured gooeys dont sneak their way out! <br> <br> 
+<p align="center">
+  <img src="https://github.com/Terasology/GooKeeper/blob/breeding-system/screenshots/Terasology-180803011519-1152x720.jpg" width="480" title="hover text">
+</p>
 
 ## Gooey Capturing
 You are provided with the revolutionary <b>PlazMaster 3000</b> cannon which can be used to stun gooeys! In order to use the gun, just aim towards any gooey and press <b>Right Mouse-Click</b>. <br>
